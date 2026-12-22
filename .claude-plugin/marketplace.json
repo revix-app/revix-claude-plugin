@@ -1,0 +1,15 @@
+{
+  "name": "revix",
+  "description": "The Revix AI plugin for Claude Code.",
+  "owner": {
+    "name": "Revix AI",
+    "email": "team@revix.ai"
+  },
+  "plugins": [
+    {
+      "name": "revix",
+      "source": "./",
+      "description": "Fix what Revix finds in your pull requests and dependencies."
+    }
+  ]
+}

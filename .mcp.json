@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "revix": {
+      "type": "http",
+      "url": "https://mcp.revix.ai/mcp"
+    }
+  }
+}

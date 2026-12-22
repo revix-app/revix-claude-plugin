@@ -1,0 +1,20 @@
+{
+  "name": "revix",
+  "displayName": "Revix AI",
+  "version": "1.0.0",
+  "description": "Fix what Revix finds in your pull requests and dependencies. Read open code review findings and known vulnerabilities, then fix them without leaving Claude Code.",
+  "author": {
+    "name": "Revix AI",
+    "email": "team@revix.ai",
+    "url": "https://www.revix.ai"
+  },
+  "homepage": "https://www.revix.ai",
+  "repository": "https://github.com/revix-app/revix-claude-plugin",
+  "license": "MIT",
+  "keywords": ["code-review", "pull-requests", "security", "vulnerabilities", "dependencies"],
+  "icon": "./logo.png",
+  "documentationUrl": "https://www.revix.ai/docs/integrations/mcp",
+  "supportUrl": "https://www.revix.ai/docs/reference/troubleshooting",
+  "privacyPolicyUrl": "https://www.revix.ai/privacy",
+  "termsOfServiceUrl": "https://www.revix.ai/terms"
+}
